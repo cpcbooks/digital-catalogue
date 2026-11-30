@@ -31,6 +31,8 @@ The production `public.publications` table was independently verified at **427 r
 
 ## Architecture and navigation
 
+**Branding branch, 2026-11-30 11:23 IST (UTC+05:30):** Official CPC header branding and transparent favicon are implemented and visually accepted by the owner on desktop and mobile, including the marginal header-height increase and favicon appearance in Chrome light and dark themes. Local checks covered the requested homepage widths, source-aware Home navigation, selection persistence and a populated 320 px selection. `node --test` passed 83 tests with one unrelated live-RPC-definition test skipped. This change is pending review and has not been merged, deployed or production-verified. Existing launch and parallel work remain separate.
+
 Supabase `publications` and `publication_assets` support the live catalogue through the existing Supabase adapter and source-aware browsing; `js/catalogue-data.js` remains a legacy/static compatibility path, **not** the canonical approved 427-publication master. Inspect deployed routing/source selection before altering either path. The shared Browse/Search, Book Details, selection persistence and contextual Back/Home navigation are accepted; do not rebuild.
 
 Publication media is stored separately from the master in Supabase Storage bucket `publication-assets` and referenced by `publication_assets`. Supported sequence: front cover → back cover → sample pages/PDFs. Preserve original cover artwork and orientation/aspect ratio. Missing media placeholders are intentional until actual assets are uploaded.

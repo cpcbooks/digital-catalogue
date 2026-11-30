@@ -1,6 +1,6 @@
 # CPC Digital Catalogue Design System
 
-Last updated: 2026-11-01 23:09 IST (UTC+05:30)
+Last updated: 2026-11-30 11:23 IST (UTC+05:30)
 
 ## Purpose and authority
 
@@ -14,7 +14,9 @@ The catalogue remains catalogue-first: primary buttons may support My Selection 
 
 ### Branding and type
 
-- The shared `.catalogue-header` contains the linked Cambridge brand and the injected My Selection control (`.catalogue-header-selection`). At `max-width: 600px` its padding is `12px 16px`, the brand name is `20px`, and the company line is `7px`.
+- The shared `.catalogue-header` contains the linked official CPC logo and the injected My Selection control (`.catalogue-header-selection`). The owner accepted the logo's desktop and mobile size, alignment, and marginal header-height increase. Branding and transparent circular favicon assets are in `assets/branding/`; the Apple touch icon retains its white background. At `max-width: 600px` header padding is `12px 16px`.
+- The official horizontal logo `assets/branding/cpc-logo.png` is a 1000 × 228 PNG. Preserve its original artwork, colours, typography and aspect ratio; do not redraw it or recreate it in text. The accepted desktop and mobile header sizing and alignment are the baseline.
+- The original circular emblem is the browser favicon: `assets/branding/favicon-16.png`, `favicon-32.png` and `favicon-48.png` are transparent RGBA PNGs at their named square sizes. Preserve the transparent exterior and internal artwork for light and dark browser themes. `assets/branding/apple-touch-icon.png` is a separate 180 × 180 RGB PNG with a white background for mobile devices.
 - Base tokens in `css/catalogue.css` are `--navy: #17365D`, `--navy-dark: #102945`, `--muted: #687386`, `--background: #F6F7F9`, `--surface: #FFFFFF`, `--border: #E4E7EC`, and `--radius: 14px`.
 - `.eyebrow` is the compact uppercase hierarchy label: `11px`, weight `800`, `1.8px` letter spacing. Inner-page refinement changes its colour to the active category accent.
 - Inner-page headings use the existing page-local `clamp()` declarations and refinement rules. The shared stage/listing pattern is `38px/45px` from `761px` upward, `34px/41px` on `761px–1023px` where the category-heading group is used, and `30px/36px` at `max-width: 760px`.
