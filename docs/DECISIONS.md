@@ -2,6 +2,10 @@
 
 Record durable decisions here. Do not rewrite history when a decision changes; add a new entry explaining the superseding decision.
 
+## 2026-11-30 11:23 IST (UTC+05:30) — Official catalogue branding
+
+The owner accepted the official horizontal CPC image as the public catalogue header, superseding the former text branding, and the original circular CPC emblem as the favicon with a transparent exterior. Desktop and mobile placement, the marginal header-height increase, and the favicon in Chrome light and dark themes were visually accepted. Preserve the source-aware Home link, selection state and existing My Selection behaviour. This decision does not imply merge or deployment.
+
 ## 2026-09-20 22:40 IST — Publication Master V1 refined after pilot
 
 **Decision:** refine the pilot Publication Master rules before the full CPC dataset is prepared. These decisions supersede conflicting field/value details in the earlier 15:53 pilot-freeze entry while preserving its overall lean-master principle.

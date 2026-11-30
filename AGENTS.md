@@ -59,6 +59,8 @@ Top-level catalogue taxonomy:
 
 Preserve user context.
 
+- Preserve the owner-approved CPC logo and favicon described in `docs/06-catalogue-design-system.md`. New public pages must use the shared header and favicon references; never redraw, recolour or distort the official artwork. Preserve the source-aware homepage link and selection state.
+
 - Internal catalogue pages should offer a compact direct **Home** route as well as the contextual parent/back route; users must not need to backtrack page-by-page to reach Home.
 - Category card background on Home opens the category landing page.
 - Nested shortcuts (e.g. LKG, Class 9, 2nd PUC) open that exact stage and must not trigger the parent-card navigation.

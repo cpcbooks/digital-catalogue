@@ -41,6 +41,7 @@ Inner-page category tones are: Early Learning `#D88936` / `#FFF7ED` / `#F0D9BF`;
 
 - The owner-approved homepage composition uses a left-aligned serif hero, functional search, four category cards, a New Arrivals structure, and the footer. The Complete Cambridge Collection panel is absent.
 - The shared logo route, My Selection control, source-aware search and Privacy Notice remain provided by the existing shared scripts. Every category destination and direct stage/class shortcut remains a real link.
+- The official image-based CPC logo replaces the former text header across public catalogue headers. Its accepted desktop and mobile presentation, source-aware Home link, selection state and My Selection placement remain the baseline; see `06-catalogue-design-system.md` for artwork and favicon requirements.
 - Category cards stack on mobile without hiding shortcuts. IM-14A/A.1 publication-card presentation is unchanged.
 - New Arrivals is curated-only at `browse.html?view=new-arrivals`, using the existing Browse page and shared publication cards. The current approved Class 1–8 Wondera Computational Thinking & AI list is configured by the permanent CPC SKUs `CPC00252`–`CPC00259`; it must not infer newness from timestamps or identifiers.
 - In New Arrivals mode, the existing breadcrumb and Back to Home / View All Publications row remain available, while Browse tabs, search, filters and sorting controls are absent. It is not a separate page and adds no ordering or checkout flow.

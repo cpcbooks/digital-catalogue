@@ -89,6 +89,15 @@ input {
 
 /* HEADER */
 
+.brand-logo {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+}
+
+.catalogue-header-brand { min-width: 0; }
+
 
 .catalogue-header {
 
