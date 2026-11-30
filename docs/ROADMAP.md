@@ -14,7 +14,7 @@ Last reconciled: 2026-11-02 IST (UTC+05:30)
 
 ## Current milestone: launch content and presentation
 
-The official header branding and transparent favicon were implemented and owner-accepted on 2026-11-30; they remain pending review and deployment. This does not complete the remaining launch content work below.
+The official header branding and transparent favicon were implemented, independently reviewed, merged in PR #37 and visually accepted by the owner on the live catalogue on 2026-11-30. Branding is complete; this does not complete the remaining launch content work below.
 
 1. Prepare and associate original **front covers** with the correct permanent SKU/publication; add back covers where available.
 2. Prepare and upload **sample pages/PDFs** selected for launch; check access, ordering and display.
